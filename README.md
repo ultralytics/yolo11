@@ -29,7 +29,7 @@ This repository is a lightweight discovery page for YOLO11. The canonical implem
 downloads, issues, and pull requests are maintained in [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics).
 
 <a href="https://platform.ultralytics.com/ultralytics/yolo11" target="_blank">
-  <img width="100%" src="https://raw.githubusercontent.com/ultralytics/assets/4b8132a680ba5bd8a9ee9316b76797eedbca874d/yolo11/performance-comparison.png" alt="YOLO11 COCO mAP versus GPU latency on NVIDIA RTX PRO 6000">
+  <img width="100%" src="https://raw.githubusercontent.com/ultralytics/assets/7e06a3828d40a70b0e377f160bd2644d724bd0da/yolo11/performance-comparison.png" alt="YOLO11 COCO mAP versus GPU latency on NVIDIA RTX PRO 6000">
 </a>
 
 <div align="center">

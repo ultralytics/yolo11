@@ -27,7 +27,7 @@
 [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) 仓库维护。
 
 <a href="https://platform.ultralytics.com/ultralytics/yolo11" target="_blank">
-  <img width="100%" src="https://raw.githubusercontent.com/ultralytics/assets/4b8132a680ba5bd8a9ee9316b76797eedbca874d/yolo11/performance-comparison.png" alt="YOLO11 在 COCO 上的 mAP 与 NVIDIA RTX PRO 6000 推理延迟的关系">
+  <img width="100%" src="https://raw.githubusercontent.com/ultralytics/assets/7e06a3828d40a70b0e377f160bd2644d724bd0da/yolo11/performance-comparison.png" alt="YOLO11 在 COCO 上的 mAP 与 NVIDIA RTX PRO 6000 推理延迟的关系">
 </a>
 
 ## 📄 文档
