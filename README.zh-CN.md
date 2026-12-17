@@ -26,6 +26,10 @@
 本仓库是 YOLO11 的轻量级发现入口。官方实现、软件包发布、模型下载、Issues 和 Pull Requests 均在
 [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) 仓库维护。
 
+<a href="https://platform.ultralytics.com/ultralytics/yolo11" target="_blank">
+  <img width="100%" src="https://raw.githubusercontent.com/ultralytics/assets/4b8132a680ba5bd8a9ee9316b76797eedbca874d/yolo11/performance-comparison.png" alt="YOLO11 在 COCO 上的 mAP 与 NVIDIA RTX PRO 6000 推理延迟的关系">
+</a>
+
 ## 📄 文档
 
 请参阅下文了解快速安装和 YOLO11 使用示例。有关训练、验证、预测和部署的完整指南，请参阅
